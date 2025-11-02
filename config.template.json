@@ -1,0 +1,6 @@
+{
+  "device_name": "Main Office Sensor",
+  "api_key": "PASTE_YOUR_OWN_KEY_HERE",
+  "data_file": "data.csv",
+  "update_interval": 20
+}
